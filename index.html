@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Munisa uchun 💌</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="animation-container"></div>
+    <div class="main-wrapper" id="quiz-container">
+        
+        <div class="step active" id="step1">
+            <p class="subtitle">sen uchun, Munisa 💌</p>
+            <h1>Kichkina kviz — katta sir bilan</h1>
+            <p class="desc">Bir nechta savolga javob ber... ehtiyot bo'l 😉</p>
+            <button onclick="nextStep(2)">Boshladik ✨</button>
+        </div>
+
+        <div class="step" id="step2">
+            <h1>01.07.2026 kuni bo'shmisan? 📅</h1>
+            <button onclick="nextStep(3)">Bo'shman ✅</button>
+            <button onclick="showError(this)">Bandman 😔</button>
+        </div>
+
+        <div class="step" id="step3">
+            <h1>Qayerga borishni xohlaysan? 🏔️</h1>
+            <button onclick="nextStep(4)">Zomin tog'lariga 😍</button>
+            <button onclick="showError(this)">O'ylab ko'raman 🤔</button>
+        </div>
+
+        <div class="step" id="step4">
+            <h1>Shu oqshomni men bilan o'tkazasanmi? 🌙</h1>
+            <button onclick="nextStep(5)">Roziman ❤️</button>
+            <button onclick="showError(this)">Bilmadim 😶</button>
+        </div>
+
+        <div class="step" id="step5">
+            <h2 class="title">To'g'ri tanlading 💕<br>Bu — uchrashuv!</h2>
+            <div class="ticket">
+                <div class="ticket-header">🎬 Zomin Tog'lari | IKKI KISHILIK CHIPTA</div>
+                <div class="ticket-body">
+                    <p>MANZIL: Zomin tog'lari</p>
+                    <p>SANA: 01.07.2026</p>
+                    <p>JOY: Yonimda ❤️</p>
+                </div>
+            </div>
+            <button onclick="sendResponse('Roziman')">Roziman! ✅</button>
+            <button onclick="sendResponse('Vaqtim yo\'q')" class="btn-error">Afsuski, vaqtim yo'q 😔</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
